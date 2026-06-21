@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+TaskFlow - Project Management
+</title>
+
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- NAVBAR -->
+
+
+<nav class="navbar">
+
+
+
+<div class="logo">
+
+🚀 TaskFlow
+
+</div>
+
+
+
+
+
+<div class="nav-right">
+
+
+<a href="login.html">
+
+Login
+
+</a>
+
+
+
+
+<a href="register.html">
+
+Register
+
+</a>
+
+
+
+
+
+<span id="userName">
+
+</span>
+
+
+
+
+
+<button onclick="logout()">
+
+Logout
+
+</button>
+
+
+
+</div>
+
+
+
+</nav>
+
+
+
+
+
+
+
+
+
+<!-- HERO SECTION -->
+
+
+<section class="hero">
+
+
+<h1>
+
+Manage Projects Smarter
+
+</h1>
+
+
+<p>
+
+Create tasks, assign members and collaborate with your team
+
+</p>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- FORM SECTION -->
+
+
+<div class="container">
+
+
+
+
+
+<!-- PROJECT CARD -->
+
+
+<div class="card">
+
+
+<h2>
+
+📁 Create Project
+
+</h2>
+
+
+
+
+<input
+
+id="projectName"
+
+placeholder="Project Name">
+
+
+
+
+
+<input
+
+id="projectDescription"
+
+placeholder="Project Description">
+
+
+
+
+
+<button
+
+class="green"
+
+onclick="createProject()">
+
+Create Project
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+<!-- TASK CARD -->
+
+
+<div class="card">
+
+
+<h2>
+
+✅ Create Task
+
+</h2>
+
+
+
+
+<input
+
+id="taskTitle"
+
+placeholder="Task Title">
+
+
+
+
+
+
+<input
+
+id="taskDescription"
+
+placeholder="Task Description">
+
+
+
+
+
+
+<input
+
+id="taskUser"
+
+placeholder="Assign Member">
+
+
+
+
+
+
+<input
+
+id="taskProject"
+
+placeholder="Project ID">
+
+
+
+
+
+<select id="taskStatus">
+
+
+<option value="todo">
+
+TO DO
+
+</option>
+
+
+
+<option value="doing">
+
+DOING
+
+</option>
+
+
+
+<option value="done">
+
+DONE
+
+</option>
+
+
+
+</select>
+
+
+
+
+
+
+<button
+
+class="blue"
+
+onclick="createTask()">
+
+Create Task
+
+</button>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+<!-- COMMENT CARD -->
+
+
+<div class="card">
+
+
+<h2>
+
+💬 Add Comment
+
+</h2>
+
+
+
+
+<input
+
+id="commentTask"
+
+placeholder="Task ID">
+
+
+
+
+
+
+<input
+
+id="commentUser"
+
+placeholder="Your Name">
+
+
+
+
+
+
+<textarea
+
+id="commentMessage"
+
+placeholder="Write Comment">
+
+</textarea>
+
+
+
+
+
+
+
+<button
+
+class="purple"
+
+onclick="addComment()">
+
+Add Comment
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- BOARD -->
+
+
+<section class="board-section">
+
+
+<h2>
+
+📌 Task Board
+
+</h2>
+
+
+
+
+
+<div class="board">
+
+
+
+
+
+
+
+<!-- TODO -->
+
+
+<div class="column todo">
+
+
+<h3>
+
+TO DO
+
+</h3>
+
+
+<div id="todo">
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+<!-- DOING -->
+
+
+<div class="column doing">
+
+
+<h3>
+
+DOING
+
+</h3>
+
+
+
+<div id="doing">
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+<!-- DONE -->
+
+
+<div class="column done">
+
+
+<h3>
+
+DONE
+
+</h3>
+
+
+
+<div id="done">
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- SOCKET IO -->
+
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+
+
+
+<script src="js/script.js"></script>
+
+
+
+</body>
+
+
+</html>

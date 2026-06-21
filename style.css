@@ -1,0 +1,671 @@
+*{
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+
+body{
+
+    margin:0;
+    background:#f8fafc;
+    color:#111827;
+
+}
+
+
+/* NAVBAR */
+
+.navbar{
+
+    background:#111827;
+    color:white;
+    padding:18px 45px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+.logo{
+
+    font-size:28px;
+    font-weight:700;
+
+}
+
+
+.nav-right{
+
+    display:flex;
+    align-items:center;
+    gap:25px;
+
+}
+
+
+.nav-right a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+
+}
+
+
+.nav-right button{
+
+    background:#ef4444;
+    border:none;
+
+    color:white;
+
+    padding:10px 25px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+
+
+
+/* HERO */
+
+
+.hero{
+
+    text-align:center;
+    padding:35px;
+
+}
+
+
+.hero h1{
+
+    font-size:38px;
+
+}
+
+
+
+
+/* FORM CARDS */
+
+
+.container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    padding:20px 50px;
+
+}
+
+
+
+.card{
+
+    background:white;
+
+    width:350px;
+
+    padding:22px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.12);
+
+
+}
+
+
+
+.card h2{
+
+    text-align:center;
+
+}
+
+
+
+
+input,textarea,select{
+
+
+    width:100%;
+
+    padding:12px;
+
+    margin:8px 0;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+
+}
+
+
+
+
+textarea{
+
+    height:90px;
+
+}
+
+
+
+.card button{
+
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    color:white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+
+}
+
+
+
+.green{
+
+    background:#16a34a;
+
+}
+
+
+
+.blue{
+
+    background:#2563eb;
+
+}
+
+
+
+.purple{
+
+    background:#9333ea;
+
+}
+
+
+
+
+
+/* BOARD */
+
+
+.board-section{
+
+    padding:30px 50px;
+
+}
+
+
+.board-section h2{
+
+    text-align:center;
+
+}
+
+
+
+
+.board{
+
+
+    display:flex;
+
+    gap:25px;
+
+    justify-content:center;
+
+
+}
+
+
+
+
+.column{
+
+
+    width:33%;
+
+    min-height:420px;
+
+    padding:20px;
+
+    border-radius:12px;
+
+
+}
+
+
+
+
+.column h3{
+
+    text-align:center;
+
+}
+
+
+
+
+/* COLORS */
+
+
+.todo{
+
+    background:#dbeafe;
+
+}
+
+
+.doing{
+
+    background:#fef3c7;
+
+}
+
+
+.done{
+
+    background:#dcfce7;
+
+}
+
+
+
+
+
+
+
+/* TASK CARD */
+
+
+.task{
+
+
+    background:white;
+
+    margin:15px 0;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+
+
+}
+
+
+
+.task h3{
+
+    margin-top:0;
+
+}
+
+
+.task p{
+
+    margin:6px 0;
+
+}
+
+
+
+
+.task button{
+
+
+    background:white;
+
+    border:1px solid #ccc;
+
+    padding:6px 12px;
+
+    border-radius:5px;
+
+
+}
+
+
+
+
+/* STATUS */
+
+
+.status{
+
+    display:inline-block;
+
+    padding:5px 10px;
+
+    border-radius:15px;
+
+    font-size:13px;
+
+}
+
+
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:900px){
+
+
+.container{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+.board{
+
+    flex-direction:column;
+
+}
+
+
+.column{
+
+    width:100%;
+
+}
+
+
+}
+/* AUTH PAGES */
+
+
+.auth-page{
+
+
+margin:0;
+
+height:100vh;
+
+background:linear-gradient(
+135deg,
+#2563eb,
+#7c3aed
+);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-family:"Segoe UI",sans-serif;
+
+
+}
+
+
+
+
+
+.auth-container{
+
+
+width:950px;
+
+display:flex;
+
+background:white;
+
+border-radius:25px;
+
+overflow:hidden;
+
+box-shadow:0 20px 50px rgba(0,0,0,0.25);
+
+
+}
+
+
+
+
+
+
+
+.auth-left{
+
+
+width:50%;
+
+padding:50px;
+
+background:#111827;
+
+color:white;
+
+
+}
+
+
+
+.auth-left h1{
+
+
+font-size:45px;
+
+}
+
+
+
+
+.auth-left h2{
+
+
+font-size:30px;
+
+
+}
+
+
+
+
+.auth-left p{
+
+
+font-size:17px;
+
+line-height:1.6;
+
+
+}
+
+
+
+
+.features p{
+
+
+background:rgba(255,255,255,0.1);
+
+padding:12px;
+
+border-radius:10px;
+
+}
+
+
+
+
+.auth-card{
+
+
+width:50%;
+
+padding:55px;
+
+text-align:center;
+
+
+}
+
+
+
+
+
+.auth-card h2{
+
+
+font-size:32px;
+
+margin-bottom:5px;
+
+
+}
+
+
+
+.auth-card p{
+
+
+color:#666;
+
+
+}
+
+
+
+
+.auth-card input{
+
+
+width:100%;
+
+padding:15px;
+
+margin:12px 0;
+
+border-radius:10px;
+
+border:1px solid #ddd;
+
+font-size:15px;
+
+
+}
+
+
+
+
+.auth-card button{
+
+
+width:100%;
+
+padding:15px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:10px;
+
+font-size:17px;
+
+cursor:pointer;
+
+
+}
+
+
+
+
+.auth-card button:hover{
+
+
+background:#1d4ed8;
+
+
+}
+
+
+
+
+.auth-card a{
+
+
+color:#2563eb;
+
+font-weight:bold;
+
+text-decoration:none;
+
+
+}
+
+
+
+
+.or{
+
+
+margin:20px;
+
+color:#999;
+
+font-weight:bold;
+
+
+}
+
+
+
+
+@media(max-width:800px){
+
+
+.auth-container{
+
+
+width:90%;
+
+display:block;
+
+
+}
+
+
+
+.auth-left,.auth-card{
+
+
+width:100%;
+
+
+}
+
+
+}
